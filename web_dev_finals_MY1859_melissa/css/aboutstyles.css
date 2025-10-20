@@ -1,0 +1,201 @@
+/*Page section setup with full viewport height, flexbox for alignment and spacing*/
+.page {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	row-gap: 50px;
+}
+
+/* Styling for section headers, which are "My Education" , "My Clients" and "Certifications and Accreditations" */
+.section__header {
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--text-dark);
+    text-align: center;
+}
+
+/* Main container for the education section, set up with flexbox for horizontal layout */
+.education-main {
+	padding-top: 10px;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	flex-direction: row;
+}
+
+/* Education section container, width and alignment adjustments */
+.education-main .education-section {
+	width: fit-content;
+	min-width: 770px;
+	max-width: 800px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	row-gap: 50px;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+/* Each study section (Masters, Bachelor, Diploma), using flexbox for layout */
+.education-main .education-section .study {
+	display: flex;
+	flex-direction: row;
+}
+
+/* Image container for the study section */
+.education-main .education-section .study .image {
+	display: flex;
+	justify-content: center;
+}
+
+/* Styling for images inside the education section (school logos, etc.) */
+.education-main .education-section .study .image img {
+	width: 300px;
+	aspect-ratio: 300/180;
+	border-radius: 10px;
+	border: 2px solid var(--primary-color);
+}
+
+/* Vertical line between the image and text section */
+.education-main .education-section .study .line {
+	min-width: 2.5px;
+	height: 180px;
+	border-radius: 10px;
+	margin-left: 20px;
+	margin-right: 20px;
+	background-color: var(--primary-color);
+}
+
+/* Reordering content for the second study section, to display image on the right */
+.education-main .education-section .study.second .image {
+	order: 2;
+}
+
+.education-main .education-section .study.second .line {
+	order: 1;
+}
+
+.education-main .education-section .study.second .texts {
+	order: 0;
+}
+
+/* Responsive styles for mobile devices (less than 768px wide) */
+@media (max-width: 850px) {
+	/* Stack study sections vertically, add styling for mobile */
+	.education-main .education-section .study {
+		flex-direction: column;
+		border: 2px solid #ccc;
+		border-radius: 20px;
+		padding: 10px;
+		box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+		background: rgba(255, 255, 255, 0.1);
+		backdrop-filter: blur(4px);
+	}
+
+	/* Adjustments to make the education section fit mobile screens */
+	.education-main .education-section {
+		min-width: 250px;
+		width: 85%;
+	}
+
+	/* Scale images down on mobile devices */
+	.education-main .education-section .study .image img {
+		width: 85%;
+		min-width: 250px;
+	}
+
+	/* Horizontal line instead of vertical for mobile */
+	.education-main .education-section .study .line {
+		width: 100%;
+		height: 4px;
+		margin: 0px;
+		margin-top: 20px;
+		margin-bottom: 5px;
+	}
+
+	/* Center-align text on mobile for better readability */
+	.education-main .education-section .study .texts {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+	
+	/* Reordering elements for better mobile layout */
+	.education-main .education-section .study.second .image {
+		order: 2;
+	}
+	.education-main .education-section .study.second .line {
+		order: 3;
+	}
+	.education-main .education-section .study.second .texts {
+		order: 4;
+	}
+
+	/* Center-align text elements on mobile */
+	.education-main .education-section .study .texts .header,
+	.education-main .education-section .study .texts .name,
+	.education-main .education-section .study .texts .year,
+	.education-main .education-section .study .texts .text {
+		text-align: center;
+	}
+	
+	/* Padding adjustment for better spacing on mobile */
+	.page {
+		padding-top: 150px;
+	}
+}
+
+/* Text formatting for education section (headers, names, etc.) */
+.education-main .education-section .study .texts .header {
+	font-size: 1.4rem;
+	font-weight: 600;
+	color: var(--main-color);
+}
+
+.education-main .education-section .study .texts .name {
+	font-size: 1.2rem;
+	font-weight: 500;
+	color: var(--text-dark);
+	margin-top: 5px;
+}
+
+.education-main .education-section .study .texts .year {
+	font-weight: 600;
+	color: var(--text-dark);
+}
+
+.education-main .education-section .study .texts .text {
+	font-weight: 500;
+	color: var(--text-dark);
+	margin-top: 10px;
+}
+
+/* Styling for the client banner section */
+.banner {
+  padding-block: 4rem;
+  overflow: hidden;
+  background-color: var(--primary-color);
+}
+
+/* Container for the scrolling banner with client logos */
+.banner__container {
+  width: max-content;
+  display: flex;
+  align-items: center;
+  gap: 8rem;
+  animation: scroll 4s linear infinite;
+}
+
+/* Styling for client logos */
+.banner__container img {
+  height: 30px;
+}
+
+/* Keyframes for the horizontal scrolling animation of the client logos */
+@keyframes scroll {
+  to {
+    transform: translateX(calc(-50% - 4rem));
+  }
+}

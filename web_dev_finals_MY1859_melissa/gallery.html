@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character encoding and viewport settings for proper display across devices -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- External CSS for remixicon and custom stylesheets -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="css/indexstyles.css" />
+    <link rel="stylesheet" href="css/gallerystyles.css" />
+
+      <!-- Title of the webpage displayed on the browser tab -->
+    <title>Professional Portfolio</title>
+  </head>
+  <body>
+    <!-- Navigation bar section -->
+    <nav>
+      <div class="nav__header">
+         <!-- Logo of the website linking back to the home page -->
+        <div class="nav__logo">
+          <a href="index.html">
+            <img src="assets/logo.png" alt="logo" />
+          </a>
+        </div>
+         <!-- Hamburger menu icon for mobile view -->
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+       <!-- Navigation links to different sections/pages of the portfolio -->
+      <ul class="nav__links" id="nav-links">
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="achieve.html">ACHIEVEMENTS</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li>
+           <!-- Button leading to the contact page -->
+            <a href="contact.html">
+                <button class="btn">CONTACT ME</button>
+              </a>
+        </li>
+      </ul>
+    </nav>
+    <!-- "Go to top" button which helps users scroll back to the top of the page -->
+    <a href="#top" class="go-top" data-go-top title="Go to Top">
+      <i class="ri-arrow-up-circle-line"></i>
+    </a>
+
+    <section class="section__container gallery__container">
+       <!-- Section header for the gallery -->  
+      <h2 class="section__header">~ My Recent Works ~</h2>
+       <!-- Full image display box that appears when a thumbnail is clicked -->  
+      <div class ="full-img" id="fullImgBox">
+         <!-- The image to be shown full screen -->  
+        <img src="gallery/gal22.jpg" alt="gallery" id="fullImg"/>
+          <!-- Button to close the full image display -->  
+        <span onclick="closeFullImg()">X</span>
+        </div>
+
+         <!-- Grid display for the image gallery thumbnails -->
+        <div class="gallery__grid">
+          <!-- Each image thumbnail in the gallery, with an onclick event to open the full image -->
+          <img src="gallery/gal22.jpg" alt="woman walking on a road using her phone" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal6.jpg" alt="two models posing" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal3.jpg" alt="woman posing near a lake" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal15.jpg" alt="shooting star" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal9.jpg" alt="blue bird sitting on a tree bark" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal11.jpg" alt="peacock with feathers" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal14.jpg" alt="the globe shown which was taken from space" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal1.jpg" alt="woman posing near grass" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal12.jpg" alt="woman wearing indian costume posing" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal16.jpg" alt="astronaut walking with a moon background with pink clouds" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal2.jpg" alt="man with yellow hoodie posing" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal17.jpg" alt="moon with a piece of land shown" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal8.jpg" alt="five women posing" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal24.jpg" alt="a zoomed up brown butterfly" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal21.jpg" alt="a zoomed up fly" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal18.jpg" alt="woman wearing chinese costume holding a flower" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal20.jpg" alt="a close up of a fox" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal4.jpg" alt="a married indian couple" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal10.jpg" alt="a blue bird on white flowers" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal13.jpg" alt="a bird with a background of a yellow moon" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal7.jpg" alt="two women holding fairy lights" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal5.jpg" alt="people posing neaxt infront of a white wall" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal19.jpg" alt="a zoomed up woman" onclick="openFullImg(this.src)"/>
+          <img src="gallery/gal23.jpg" alt="close up on 3 flowers of the colours pink and yellow" onclick="openFullImg(this.src)"/>
+  
+        </div>
+      </section>
+
+      <!-- A footer section crediting the photographer and providing a link to the contact page -->
+      <div class="photo_contact">
+        <h4>All photographs taken by Melissa</h4>
+        <br>
+        <div class="buttons">
+          <a href="contact.html">Contact Me</a>
+      </div>
+      </div>
+
+
+        <!-- Footer section with copyright and social media links -->
+        <footer class="footer">
+          <div class="left">
+            &copy; Merlin Melissa Jeyabal • All Rights Reserved
+          </div>
+          <div class="right">
+            <!-- Social media icons linking to respective platforms -->
+            <div class="social"><a href="https://www.linkedin.com" target="_blank"><i class="ri-linkedin-box-fill"></i></a></div>  
+            <div class="social"><a href="https://www.facebook.com" target="_blank"><i class="ri-facebook-circle-fill"></i></a></div>
+            <div class="social"><a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-line"></i></a></div>
+            <div class="social"><a href="https://twitter.com" target="_blank"><i class="ri-twitter-x-fill"></i></a></div>
+          </div>
+        </footer>
+      </div>
+    
+      <!-- Link to the main JavaScript file for dynamic functionality -->
+      <script src="main.js"></script>
+  </body>
+</html>

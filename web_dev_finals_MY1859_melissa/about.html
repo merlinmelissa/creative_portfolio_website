@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character encoding and viewport settings for proper display across devices -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- External CSS for remixicon and custom stylesheets -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="css/aboutstyles.css" />
+    <link rel="stylesheet" href="css/indexstyles.css" />
+    
+    <!-- Title of the webpage displayed on the browser tab -->
+    <title>Professional Portfolio</title>
+  </head>
+  <body>
+    
+    <!-- Navigation bar section -->
+    <nav>
+      <div class="nav__header">
+        <!-- Logo of the website linking back to the home page -->
+        <div class="nav__logo">
+          <a href="index.html">
+            <img src="assets/logo.png" alt="logo of website" />
+          </a>
+        </div>
+        <!-- Hamburger menu icon for mobile view -->
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      
+      <!-- Navigation links to different sections/pages of the portfolio -->
+      <ul class="nav__links" id="nav-links">
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="achieve.html">ACHIEVEMENTS</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li>
+          <!-- Button leading to the contact page -->
+          <a href="contact.html">
+            <button class="btn">CONTACT ME</button>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- "Go to top" button which helps users scroll back to the top of the page -->
+    <a href="#top" class="go-top" data-go-top title="Go to Top">
+      <i class="ri-arrow-up-circle-line"></i>
+    </a>
+
+    <!-- Section displaying the education background -->
+    <div class="page">
+      <h2 class="section__header">~ My Education ~</h2>
+      
+      <!-- Main section for listing education -->
+      <main class="education-main">
+        <div class="education-section">
+          
+          <!-- Masters degree information -->
+          <div class="study first">
+            <div class="image">
+              <!-- Image related to the degree/university -->
+              <img src="assets/rmit.jpg" alt="rmit university">
+            </div>
+            <div class="line"></div>
+            <div class="texts">
+              <div class="header">Masters Degree</div>
+              <div class="name">RMIT University</div>
+              <div class="year">2026-2026</div>
+              <div class="text">I pursued the Masters degree in photography.</div>
+            </div>
+          </div>
+          
+          <!-- Bachelors degree information -->
+          <div class="study second">
+            <div class="image">
+              <img src="assets/rmit.jpg" alt="rmit university">
+            </div>
+            <div class="line"></div>
+            <div class="texts">
+              <div class="header">Bachelor Degree</div>
+              <div class="name">RMIT University</div>
+              <div class="year">2018-2021</div>
+              <div class="text">I pursued the Bachelors degree in Bachelor of Arts (Photography).</div>
+            </div>
+          </div>
+          
+          <!-- Diploma information -->
+          <div class="study third">
+            <div class="image">
+              <img src="assets/SP.png" alt="singapore polytechnic">
+            </div>
+            <div class="line"></div>
+            <div class="texts">
+              <div class="header">Diploma</div>
+              <div class="name">Singapore Polytechnic</div>
+              <div class="year">2018-2022</div>
+              <div class="text">I pursued the diploma in photography and digital imaging.</div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Section displaying clients the photographer has worked with -->
+      <h2 class="section__header">~ My clients ~</h2>
+      <section class="banner">
+        <div class="banner__container">
+          <!-- Client logos/banners -->
+          <img src="assets/banner-1.png" alt="H&M" />
+          <img src="assets/banner-2.png" alt="OBEY" />
+          <img src="assets/banner-3.png" alt="LACOSTE" />
+          <img src="assets/banner-4.png" alt="LEVI'S" />
+          <img src="assets/banner-5.png" alt="AMAZON" />
+          <img src="assets/banner-6.png" alt="LV" />
+          <img src="assets/banner-7.png" alt="ZARA" />
+        </div>
+      </section>
+
+      <!-- Section displaying certifications and accreditations -->
+      <div class="page">
+        <h2 class="section__header">~ Certifications and Accreditations ~</h2>
+        
+        <!-- Main section for listing certifications -->
+        <main class="education-main">
+          <div class="education-section">
+            
+            <!-- Adobe certification -->
+            <div class="study first">
+              <div class="image">
+                <img src="assets/adobecert.jpg" alt="adobe certificate">
+              </div>
+              <div class="line"></div>
+              <div class="texts">
+                <div class="header">Adobe Certified Professional</div>
+                <div class="name">Offered by: Adobe</div>
+                <div class="text"> These certifications demonstrate proficiency in Adobe software, crucial for photographers in post-processing.</div>
+              </div>
+            </div>
+            
+            <!-- Certified Professional Photographer -->
+            <div class="study second">
+              <div class="image">
+                <img src="assets/ppa.jpg" alt="Certified Professional Photographer">
+              </div>
+              <div class="line"></div>
+              <div class="texts">
+                <div class="header">Certified Professional Photographer (CPP)</div>
+                <div class="name">Offered by: Professional Photographers of America (PPA)</div>
+                <div class="text"> The CPP designation signifies mastery of professional photography techniques.</div>
+              </div>
+            </div>
+            
+            <!-- Fellowship from Royal Photographic Society -->
+            <div class="study third">
+              <div class="image">
+                <img src="assets/rps.jpg" alt="Fellowship of the Royal Photographic Society">
+              </div>
+              <div class="line"></div>
+              <div class="texts">
+                <div class="header">Fellowship of the Royal Photographic Society (FRPS)</div>
+                <div class="name">Offered by: The Royal Photographic Society (RPS) in the UK</div>
+                <div class="text">The FRPS is the highest distinction of the RPS, recognizing outstanding photographic skills and contributions to the field. The application process includes a portfolio submission and was highly competitive.</div>
+              </div>
+            </div>
+          </div>
+        </main>
+        
+        <!-- Footer section with copyright and social media links -->
+        <footer class="footer">
+          <div class="left">
+            &copy; Merlin Melissa Jeyabal • All Rights Reserved
+          </div>
+          <div class="right">
+            <!-- Social media icons linking to respective platforms -->
+            <div class="social"><a href="https://www.linkedin.com" target="_blank"><i class="ri-linkedin-box-fill"></i></a></div>  
+            <div class="social"><a href="https://www.facebook.com" target="_blank"><i class="ri-facebook-circle-fill"></i></a></div>
+            <div class="social"><a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-line"></i></a></div>
+            <div class="social"><a href="https://twitter.com" target="_blank"><i class="ri-twitter-x-fill"></i></a></div>
+          </div>
+        </footer>
+      </div>
+    
+      <!-- Link to the main JavaScript file for dynamic functionality -->
+      <script src="main.js"></script>
+  </body>
+</html>

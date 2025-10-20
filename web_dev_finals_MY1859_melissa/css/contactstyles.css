@@ -1,0 +1,193 @@
+/* General section styling */
+section {
+    position: relative; /* Position relative for content placement */
+    min-height: 100vh; /* Full viewport height */
+    padding: 50px 100px; /* Padding around the section */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: none; /* Transparent background */
+    overflow: hidden; /* Hides overflow content */
+}
+
+/* Background video settings */
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%; /* Covers the full width of the section */
+    height: 100%; /* Covers the full height of the section */
+    object-fit: cover; /* Ensures video scales proportionally to cover the section */
+    z-index: -1; /* Places the video behind all other content */
+}
+
+/* Content and container settings to ensure they appear above the video */
+.sec .content, .container {
+    position: relative; /* Makes content stay above video */
+    z-index: 1; /* Ensures content is on top of the video */
+}
+
+/* Styling for content section */
+.sec .content {
+    max-width: 800px;
+    text-align: center; /* Centers the text */
+}
+
+/* Title styling */
+.sec .content h2 {
+    font-size: 36px; /* Title size */
+    font-weight: 500;
+    color: var(--text-light); /* White text color */
+}
+
+/* Paragraph styling */
+.sec .content p {
+    font-weight: 400;
+    color: var(--text-light); /* White text color */
+}
+
+/* Container styling (holds contact info and form) */
+.container {
+    width: 100%;
+    display: flex; /* Flexbox layout */
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+}
+
+/* Contact information section */
+.container .contactInfo {
+    width: 50%;
+    display: flex;
+    flex-direction: column; /* Vertically stacks each contact box */
+}
+
+/* Each individual contact info box */
+.container .contactInfo .box {
+    position: relative;
+    padding: 20px 0;
+    display: flex; /* Flexbox layout for icons and text */
+}
+
+/* Icon styling inside each contact info box */
+.container .contactInfo .box .icon {
+    min-width: 60px;
+    height: 60px;
+    background: var(--text-light); /* White background for the icons */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%; /* Makes the icon background a circle */
+    font-size: 22px; /* Icon size */
+}
+
+/* Contact text (address, phone, email) */
+.container .contactInfo .box .text {
+    display: flex;
+    margin-left: 20px;
+    font-size: 16px;
+    color: var(--text-dark); /* Dark text color */
+    flex-direction: column;
+    font-weight: 500;
+}
+
+/* Contact text titles (Address, Phone, Email) */
+.container .contactInfo .box .text h3 {
+    font-weight: 500;
+    color: var(--heading); /* Purple color for headings */
+}
+
+/* Contact form styling */
+.contactForm {
+    width: 40%;
+    padding: 40px;
+    background: rgba(0, 6, 40, 0.5); /* Semi-transparent background */
+    border-radius: 55px; /* Rounded corners */
+}
+
+/* Contact form title */
+.contactForm h2 {
+    font-size: 30px;
+    color: var(--text-light); /* White text */
+    font-weight: 500;
+}
+
+/* Form input styling */
+.contactForm .inputBox {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Input and textarea fields styling */
+.contactForm .inputBox input,
+.contactForm .inputBox textarea {
+    width: 100%; /* Full width */
+    padding: 5px 5px;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none; /* No border */
+    border-bottom: 2px solid var(--text-dark); /* Bottom border */
+    outline: none; /* Removes default focus outline */
+    resize: none; /* Disables resizing for textarea */
+}
+
+/* Placeholder styling for inputs */
+.contactForm .inputBox span {
+    position: absolute;
+    left: 0;
+    padding: 5px 5px;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none; /* Prevents pointer interaction */
+    transition: 0.5s; /* Smooth transition */
+    color: var(--heading); /* Purple color */
+}
+
+/* When input is focused or valid, animate label */
+.contactForm .inputBox input:focus ~ span, 
+.contactForm .inputBox input:valid ~ span, 
+.contactForm .inputBox textarea:focus ~ span, 
+.contactForm .inputBox textarea:valid ~ span {
+    color: var(--labels); /* Change label color */
+    font-size: 13px;
+    transform: translateY(-25px); /* Moves label up */
+}
+
+/* Submit button styling */
+.contactForm .inputBox input[type="submit"] {
+    width: 100px;
+    background: var(--labels); /* Blue background */
+    color: var(--text-light); /* White text */
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* Responsive design for mobile devices */
+@media (max-width: 768px) {
+    .sec {
+        padding: 50px; /* Smaller padding for smaller screens */
+        padding-top: 150px; /* Adds top padding */
+    }
+    
+    /* Stack contact info and form vertically on smaller screens */
+    .container {
+        flex-direction: column;
+    }
+
+    /* Adjust contact info width */
+    .container .contactInfo {
+        margin-bottom: 40px; /* Adds margin below contact info */
+    }
+
+    /* Full width for contact info and form on mobile */
+    .container .contactInfo,
+    .contactForm {
+        width: 100%;
+    }
+}
+

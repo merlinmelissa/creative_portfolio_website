@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character encoding and viewport settings for proper display across devices -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- External CSS for remixicon and custom stylesheets -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="css/contactstyles.css" />
+    <link rel="stylesheet" href="css/indexstyles.css" />
+    
+    <!-- Title of the webpage displayed on the browser tab -->
+    <title>Professional Portfolio</title>
+  </head>
+  <body>
+    
+    <!-- Navigation bar section -->
+    <nav>
+      <div class="nav__header">
+        <!-- Logo of the website linking back to the home page -->
+        <div class="nav__logo">
+          <a href="index.html">
+            <img src="assets/logo.png" alt="logo" />
+          </a>
+        </div>
+        <!-- Hamburger menu icon for mobile view -->
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      
+      <!-- Navigation links to different sections/pages of the portfolio -->
+      <ul class="nav__links" id="nav-links">
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="achieve.html">ACHIEVEMENTS</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li>
+          <!-- Button leading to the contact page -->
+          <a href="contact.html">
+            <button class="btn">CONTACT ME</button>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    
+
+   
+    <section class="sec">
+      <!-- Video section that plays in the background -->
+      <video autoplay muted loop playsinline class="background-video">
+          <!-- Source of the video file -->
+          <source src="nature.mp4" type="video/mp4" alt="a video where a mountain is shown with stars moving across">
+      </video>
+      
+      <!-- Content overlaying the video [2] W3Schools-->
+      <div class="content">
+          <h2>Contact Me</h2>
+          <p>Here at <b><em>mmj Timeless Tokens&copy</em></b> I cater to all your special needs so that you can treasure your wonderful moments whenever you want. Feel free to visit my studio or contact me today for a timeless token for you to keep for eternity.</p>
+      </div>
+      
+      <!-- Contact information and form container -->
+      <div class="container">
+          <!-- Contact information (Address, Phone, Email) -->
+          <div class="contactInfo">
+              <!-- Box containing address information -->
+              <div class="box">
+                  <div class="icon"><i class="ri-map-pin-line"></i></div>
+                  <div class="text">
+                      <h3>Address</h3>
+                      <p>123 Marina Gardens Avenue,<br>#45-67 Marina Bay,<br>Singapore 018900</p>
+                  </div>
+              </div>
+              
+              <!-- Box containing phone information -->
+              <div class="box">
+                  <div class="icon"><i class="ri-phone-fill"></i></div>
+                  <div class="text">
+                      <h3>Phone</h3>
+                      <p>+65 1234 5678</p>
+                  </div>
+              </div>
+              
+              <!-- Box containing email information -->
+              <div class="box">
+                  <div class="icon"><i class="ri-mail-line"></i></div>
+                  <div class="text">
+                      <h3>Email</h3>
+                      <p>mmjtimelesstokens@email.com</p>
+                  </div>
+              </div>
+          </div>
+          
+          <!-- Contact form for user queries -->
+          <div class="contactForm">
+              <form>
+                  <h2>Any Queries</h2>
+                  <!-- Full Name input -->
+                  <div class="inputBox">
+                      <input type="text" name="" required="required">
+                      <span>Full Name</span>
+                  </div>
+                  
+                  <!-- Email input -->
+                  <div class="inputBox">
+                      <input type="text" name="" required="required">
+                      <span>Email</span>
+                  </div>
+                  
+                  <!-- Message input (textarea) -->
+                  <div class="inputBox">
+                      <textarea required=""></textarea>
+                      <span>Type your Message...</span>
+                  </div>
+                  
+                  <!-- Submit button -->
+                  <div class="inputBox">
+                      <input type="submit" name="" value="Send">
+                  </div>
+              </form>
+          </div>
+      </div>
+  </section>
+  
+
+        <!-- Footer section with copyright and social media links -->
+        <footer class="footer">
+          <div class="left">
+            &copy; Merlin Melissa Jeyabal • All Rights Reserved
+          </div>
+          <div class="right">
+            <!-- Social media icons linking to respective platforms -->
+            <div class="social"><a href="https://www.linkedin.com" target="_blank"><i class="ri-linkedin-box-fill"></i></a></div>  
+            <div class="social"><a href="https://www.facebook.com" target="_blank"><i class="ri-facebook-circle-fill"></i></a></div>
+            <div class="social"><a href="https://www.instagram.com" target="_blank"><i class="ri-instagram-line"></i></a></div>
+            <div class="social"><a href="https://twitter.com" target="_blank"><i class="ri-twitter-x-fill"></i></a></div>
+          </div>
+        </footer>
+      </div>
+    
+      <!-- Link to the main JavaScript file for dynamic functionality -->
+      <script src="main.js"></script>
+  </body>
+</html>
